@@ -1,0 +1,137 @@
+.cta {
+    width: 100%;
+    height: 100vh;
+    background-color: #0d0d0d;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    position: relative;
+}
+
+.cta__container {
+    text-align: center;
+    z-index: 10;
+    padding: 0 20px;
+    width: 100%;
+}
+
+.cta__heading {
+    font-family: 'Inter', sans-serif;
+    font-weight: 900;
+    font-size: clamp(3rem, 10vw, 7.5rem);
+    color: #ffffff;
+    line-height: 0.85;
+    letter-spacing: -5px;
+    text-transform: uppercase;
+    margin: 0;
+    will-change: transform, color;
+}
+
+.cta__content {
+    margin-top: 20px;
+    position: relative;
+}
+
+.cta__subtitle {
+    font-family: 'Inter', sans-serif;
+    font-size: clamp(1rem, 2vw, 1.2rem);
+    color: #555;
+    max-width: 550px;
+    margin: -70px auto 120px;
+    line-height: 1.6;
+}
+
+.cta__button {
+    background-color: #ffffff;
+    color: #000000;
+    width: 150px;
+    height: 50px;
+    border: none;
+    color: #000;
+    position: relative;
+    font-weight: bold;
+    font-size: 0.87rem;
+    transition-duration: .2s;
+    background: none;
+    font-family: Arial, Helvetica, sans-serif;
+    cursor: pointer;
+    text-decoration: none;
+    user-select: none;
+    padding: 0;
+    z-index: 1;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.cta__button span {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    z-index: 11;
+    background: #fff;
+    border-radius: 7px;
+    transition: 0.4s ease;
+}
+
+.cta__button:before,
+.cta__button:after {
+    content: '';
+    position: absolute;
+    left: -2px;
+    top: -2px;
+    border-radius: 10px;
+    background: linear-gradient(35deg, #fb0094, #0000ff, #00ff00, #ffff00, #ff0000, #fb0094,
+            #0000ff, #00ff00, #ffff00, #ff0000);
+    background-size: 400%;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    animation: gloww 21s linear infinite;
+    transform: scale(0.8);
+}
+
+.cta__button span:hover {
+    transform: scale(1.1);
+}
+
+.cta__button a {
+    text-decoration: none;
+    color: #000;
+}
+
+@keyframes gloww {
+    0% {
+        background-position: 0 0;
+    }
+
+    50% {
+        background-position: 400% 0;
+    }
+
+    100% {
+        background-position: 0 0;
+    }
+}
+
+.cta__button:after {
+    filter: blur(50px);
+}
+
+@media (max-width: 768px) {
+    .cta__heading {
+        letter-spacing: -2px;
+    }
+
+    .cta__button {
+        font-size: 0.8rem;
+    }
+}
+
+.cta__subtitle>span {
+    font-size: clamp(0.5rem, 0.9vw, 0.8rem);
+}

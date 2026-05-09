@@ -1,0 +1,169 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@700;900&display=swap');
+
+.statistics {
+    padding: 160px 0;
+    position: relative;
+    background: #ffffff;
+    overflow: hidden;
+    width: 100%;
+    min-height: 59vh;
+}
+
+.holographic-layer {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(125deg,
+            rgba(255, 255, 255, 0) 0%,
+            rgba(255, 255, 255, 0.5) 15%,
+            rgba(213, 224, 255, 0.5) 25%,
+            rgba(255, 255, 255, 0.5) 35%,
+            rgba(255, 218, 243, 0.5) 50%,
+            rgba(255, 255, 255, 0.5) 65%,
+            rgba(197, 255, 220, 0.4) 75%,
+            rgba(255, 255, 255, 0.5) 85%,
+            rgba(255, 255, 255, 0) 100%);
+    background-size: 200% 200%;
+    animation: holoMove 8s ease infinite;
+    z-index: 1;
+}
+
+@keyframes holoMove {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+.holographic-noise {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0.08;
+    z-index: 2;
+    pointer-events: none;
+}
+
+.statistics__container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 40px;
+    position: relative;
+    z-index: 10;
+    text-align: center;
+}
+
+.statistics__grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-bottom: 80px;
+    width: 100%;
+}
+
+.stat-card {
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(12px);
+    border: 2px solid #000000;
+    padding: 60px 30px;
+    text-align: left;
+    box-shadow: 12px 12px 0px #000000;
+    transition: all 0.3s ease;
+}
+
+.stat-card:hover {
+    transform: translate(-10px, -10px);
+    box-shadow: 22px 22px 0px #000000;
+    background: #ffffff;
+}
+
+.stat-card__visual {
+    display: flex;
+    align-items: baseline;
+    color: #000000;
+}
+
+.stat-card__number {
+    font-size: clamp(3rem, 6vw, 5rem);
+    font-weight: 900;
+    letter-spacing: -3px;
+    line-height: 1;
+}
+
+.stat-card__suffix {
+    font-size: 1.8rem;
+    font-weight: 900;
+    margin-left: 2px;
+}
+
+.stat-card__line {
+    width: 50px;
+    height: 6px;
+    background: #000;
+    margin: 20px 0;
+}
+
+.stat-card__label {
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #000;
+}
+
+.nike-stats-btn {
+    background: #000;
+    color: #fff;
+    padding: 22px 60px;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    border: none;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 15px;
+    transition: 0.3s;
+}
+
+.nike-stats-btn:hover {
+    transform: scale(1.05);
+    background: #111;
+}
+
+@media (max-width: 850px) {
+    .statistics__grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.line {
+    position: absolute;
+    left: -240px;
+    top: 65px;
+    height: 70px;
+    z-index: 0;
+}
+
+.line2 {
+    position: absolute;
+    right: -200px;
+    top: 530px;
+    height: 70px;
+}
+
+.nike-stats-btn a{
+    text-decoration: none;
+    color: #fff;
+}

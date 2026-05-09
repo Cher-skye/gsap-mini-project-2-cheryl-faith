@@ -1,0 +1,9 @@
+:root {
+  --black: #030303;
+  --white: #f6f6f6;
+}
+
+html{
+  scroll-behavior: smooth;
+  transition: 1s ease;
+}
